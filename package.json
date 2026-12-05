@@ -11,7 +11,7 @@
     "@modyfi/vite-plugin-yaml": "^1.1.1",
     "@playwright/test": "1.65.1",
     "@types/d3": "^7.4.3",
-    "@types/node": "^26.6.7",
+    "@types/node": "^26.6.11",
     "js-yaml": "^5.5.0",
     "playwright": "1.65.1",
     "prettier": "^3.10.1",

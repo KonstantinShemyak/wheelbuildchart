@@ -12,7 +12,7 @@
     "@playwright/test": "1.66.0",
     "@types/d3": "^7.4.3",
     "@types/node": "^26.6.12",
-    "js-yaml": "^5.6.0",
+    "js-yaml": "^5.6.1",
     "playwright": "1.66.0",
     "prettier": "^3.10.3",
     "typescript": "^7.0.2",
